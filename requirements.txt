@@ -1,0 +1,7 @@
+mcp
+fastmcp
+ollama
+opencv-python
+pillow
+numpy
+aiosqlite
