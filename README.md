@@ -67,4 +67,3 @@ Once the 🔨 icon appears in Claude, try asking:
 ## 📚 Advanced Documentation
 *   [Architecture Deep Dive](ARCHITECTURE.md)
 *   [Technical Implementation Details](TECHNICAL_DEEP_DIVE.md)
-*   [Developer Mega-Blog](MEGA_BLOG.md)
